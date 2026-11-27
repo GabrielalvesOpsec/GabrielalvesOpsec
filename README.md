@@ -43,7 +43,7 @@ Desenvolvo portfólio técnico voltado a **segurança de aplicações (OWASP), a
 | :--- | :--- | :--- |
 | [**web-app-pentest-portfolio**](https://github.com/GabrielalvesOpsec/web-app-pentest-portfolio) | Segurança Web & APIs · OWASP | Relatório técnico *black-box* (CVSS v3.1), PoCs anonimizados em Bash (RLS Bypass, Webhook Injection, XSS) e plano de mitigação priorizado |
 | [**bandit-overthewire-portfolio**](https://github.com/GabrielalvesOpsec/bandit-overthewire-portfolio) | Linux · CLI · Automação Bash | Walkthrough documentado dos níveis 0–11 (permissões, `find`, `strings`, Base64, pipelines) + script auxiliar de conexão SSH |
-| [**mgl-connect**](https://github.com/GabrielalvesOpsec/mgl-connect) | C# · ASP.NET Core · Docker | Aplicação acadêmica (.NET 10) com autenticação, controle de acesso por perfil (RBAC), APIs, rastreamento de alta entropia, auditoria, Docker e CI com Gitleaks |
+| [**mgl-connect-portfolio**](https://github.com/GabrielalvesOpsec/mgl-connect-portfolio) | C# · ASP.NET Core · Docker | Aplicação acadêmica (.NET 10) com autenticação, controle de acesso por perfil (RBAC), APIs, rastreamento de alta entropia, auditoria, Docker e CI com Gitleaks |
 
 ---
 
