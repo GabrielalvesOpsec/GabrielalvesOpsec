@@ -1,0 +1,32 @@
+<svg width="480" height="205" viewBox="0 0 480 205" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="GITHUB OVERVIEW">
+  <defs>
+    <linearGradient id="bgS" x1="0" y1="0" x2="480" y2="205" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#090E1A"/>
+      <stop offset="100%" stop-color="#0F172A"/>
+    </linearGradient>
+    <linearGradient id="accS" x1="0" y1="0" x2="480" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#10B981"/>
+      <stop offset="100%" stop-color="#06B6D4"/>
+    </linearGradient>
+  </defs>
+  <rect width="480" height="205" rx="12" fill="url(#bgS)" stroke="#1E293B" stroke-width="1.5"/>
+  <rect x="1" y="1" width="478" height="3" rx="1.5" fill="url(#accS)"/>
+  <circle cx="28" cy="28" r="4" fill="#10B981"/>
+  <text x="40" y="32" fill="#10B981" font-family="'JetBrains Mono',ui-monospace,monospace" font-size="11.5" font-weight="600" letter-spacing="1.4">GITHUB OVERVIEW</text>
+  <text x="456" y="32" text-anchor="end" fill="#64748B" font-family="'JetBrains Mono',ui-monospace,monospace" font-size="10.5">@GabrielalvesOpsec</text>
+  <line x1="24" y1="46" x2="456" y2="46" stroke="#1E293B" stroke-width="1"/>
+
+  <g transform="translate(24, 60)">
+    <rect x="0" y="0" width="208" height="58" rx="8" fill="#0B1324" stroke="#1E293B"/>
+    <text x="14" y="23" fill="#94A3B8" font-family="'Inter',system-ui,sans-serif" font-size="11">Contributions (12 mo)</text>
+    <text x="14" y="46" fill="#F8FAFC" font-family="'JetBrains Mono',ui-monospace,monospace" font-size="20" font-weight="700">48</text>
+
+    <rect x="224" y="0" width="208" height="58" rx="8" fill="#0B1324" stroke="#1E293B"/>
+    <text x="238" y="23" fill="#94A3B8" font-family="'Inter',system-ui,sans-serif" font-size="11">Public Repositories · Followers</text>
+    <text x="238" y="46" fill="#22D3EE" font-family="'JetBrains Mono',ui-monospace,monospace" font-size="20" font-weight="700">7 <tspan fill="#64748B" font-size="14">/</tspan> <tspan fill="#6EE7B7">2</tspan> <tspan fill="#64748B" font-size="11">(0★)</tspan></text>
+  </g>
+
+  <text x="24" y="142" fill="#94A3B8" font-family="'Inter',system-ui,sans-serif" font-size="11" font-weight="600">Top Languages</text>
+  <rect x="24.0" y="152" width="209.8" height="8" rx="2" fill="#00ADD8"/><rect x="235.3" y="152" width="147.0" height="8" rx="2" fill="#3178c6"/><rect x="383.8" y="152" width="47.8" height="8" rx="2" fill="#7355dd"/><rect x="433.1" y="152" width="22.9" height="8" rx="2" fill="#f1e05a"/>
+  <circle cx="28" cy="176" r="4" fill="#00ADD8"/><text x="37" y="180" fill="#CBD5E1" font-family="'Inter',system-ui,sans-serif" font-size="11">Go 49%</text><circle cx="138" cy="176" r="4" fill="#3178c6"/><text x="147" y="180" fill="#CBD5E1" font-family="'Inter',system-ui,sans-serif" font-size="11">TypeScript 34%</text><circle cx="248" cy="176" r="4" fill="#7355dd"/><text x="257" y="180" fill="#CBD5E1" font-family="'Inter',system-ui,sans-serif" font-size="11">C# 11%</text><circle cx="358" cy="176" r="4" fill="#f1e05a"/><text x="367" y="180" fill="#CBD5E1" font-family="'Inter',system-ui,sans-serif" font-size="11">JavaScript 6%</text>
+</svg>
