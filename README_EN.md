@@ -27,7 +27,7 @@
 
 I hold a **Technologist Degree in Systems Analysis and Development (UNIP · Dec 2026)** and a **Technical Degree in IT (ETEC de Itanhaém)**, with hands-on experience in **technical support, local server administration, network assets, access control, and system hardening**.
 
-I build technical portfolio projects focused on **Application Security (OWASP WSTG / API Top 10)**, **infrastructure and container hardening**, **vulnerability assessment**, **Linux**, and **security automation**, while currently pursuing the **Junior Cybersecurity Analyst Career Path (Cisco Networking Academy)**.
+I build technical portfolio projects focused on **Application Security (OWASP WSTG / API Top 10)**, **infrastructure and container hardening**, **vulnerability assessment**, **Linux**, and **security automation**, while currently pursuing the **Junior Cybersecurity Analyst Career Path (Cisco Networking Academy)** and preparing to start a **Postgraduate Program in Cyber Defense (Defensive Cyber Security) at FIAP**.
 
 I am open to opportunities in **SOC L1**, **Infrastructure Security**, **Application Security (AppSec)**, and **Linux / Technical Support**.
 
@@ -142,6 +142,7 @@ I am open to opportunities in **SOC L1**, **Infrastructure Security**, **Applica
 <p align="center">
   <img src="assets/certs/cisco-intro-cyber-en.svg" width="270" alt="Introduction to Cybersecurity — Cisco Networking Academy" title="Introduction to Cybersecurity — Cisco Networking Academy (Nov 2026)" />
   <img src="assets/certs/cisco-junior-analyst-en.svg" width="270" alt="Junior Cybersecurity Analyst — Cisco Networking Academy" title="Junior Cybersecurity Analyst Career Path — Cisco Networking Academy (In Progress)" />
+  <img src="assets/certs/fiap-pos-cyber-en.svg" width="270" alt="Postgraduate Program in Cyber Defense (Defensive Cyber Security) — FIAP" title="Postgraduate Program in Cyber Defense (Defensive Cyber Security) — FIAP (Upcoming)" />
   <img src="assets/certs/unip-ads-en.svg" width="270" alt="A.S. in Systems Analysis and Development — UNIP" title="A.S. in Systems Analysis and Development — UNIP (Completed Dec 2026)" />
   <img src="assets/certs/etec-ads-en.svg" width="270" alt="Technical Degree in Systems Development — ETEC" title="Technical Degree in Systems Development — ETEC (2024)" />
   <img src="assets/certs/idiomas-en.svg" width="270" alt="Languages — Portuguese, English and Spanish" title="Portuguese Native · English Technical Reading · Spanish Basic" />

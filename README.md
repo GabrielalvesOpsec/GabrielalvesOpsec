@@ -27,7 +27,7 @@
 
 Formado em **Análise e Desenvolvimento de Sistemas (UNIP · dez/2026)** com formação técnica em TI (**ETEC de Itanhaém**) e experiência prática em **suporte técnico, administração de servidores locais, ativos de rede, controle de acesso e hardening**.
 
-Atuo no desenvolvimento de projetos e estudos práticos voltados a **segurança de aplicações (OWASP WSTG / API Top 10)**, **hardening de infraestrutura e containers**, **análise de vulnerabilidades**, **Linux** e **automação**, atualmente trilhando a carreira **Junior Cybersecurity Analyst (Cisco Networking Academy)**.
+Atuo no desenvolvimento de projetos e estudos práticos voltados a **segurança de aplicações (OWASP WSTG / API Top 10)**, **hardening de infraestrutura e containers**, **análise de vulnerabilidades**, **Linux** e **automação**, atualmente trilhando a carreira **Junior Cybersecurity Analyst (Cisco Networking Academy)** e com início previsto da **Pós-Graduação em Cyber Defense (Defensive Cyber Security) pela FIAP**.
 
 Busco oportunidades em **SOC N1**, **Segurança de Infraestrutura**, **Segurança de Aplicações (AppSec)** ou **Suporte / Linux**.
 
@@ -142,6 +142,7 @@ Busco oportunidades em **SOC N1**, **Segurança de Infraestrutura**, **Seguranç
 <p align="center">
   <img src="assets/certs/cisco-intro-cyber.svg" width="270" alt="Introduction to Cybersecurity — Cisco Networking Academy" title="Introduction to Cybersecurity — Cisco Networking Academy (Nov/2026)" />
   <img src="assets/certs/cisco-junior-analyst.svg" width="270" alt="Junior Cybersecurity Analyst — Cisco Networking Academy" title="Trilha Junior Cybersecurity Analyst — Cisco Networking Academy (Em andamento)" />
+  <img src="assets/certs/fiap-pos-cyber.svg" width="270" alt="Pós-Graduação em Cyber Defense (Defensive Cyber Security) — FIAP" title="Pós-Graduação em Cyber Defense (Defensive Cyber Security) — FIAP (Próximo passo)" />
   <img src="assets/certs/unip-ads.svg" width="270" alt="Tecnólogo em Análise e Desenvolvimento de Sistemas — UNIP" title="Tecnólogo em ADS — UNIP (Concluído em dez/2026)" />
   <img src="assets/certs/etec-ads.svg" width="270" alt="Técnico em Análise e Desenvolvimento de Sistemas — ETEC de Itanhaém" title="Técnico em ADS — ETEC de Itanhaém (2024)" />
   <img src="assets/certs/idiomas.svg" width="270" alt="Idiomas — Português, Inglês e Espanhol" title="Português Nativo · Inglês Leitura Técnica · Espanhol Básico" />
